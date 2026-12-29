@@ -65,7 +65,7 @@ export const PROJECTS: Project[] = [
       'Ingests PDFs, YouTube transcripts, and web articles to generate adaptive quizzes and active-recall flashcards via Google Gemini. Built on a ChromaDB HNSW vector pipeline with sub-200ms semantic retrieval, SQLite fallback, and an asynchronous FastAPI backend with JWT auth, RBAC, and SlowAPI rate limiting across 15+ relational tables.',
     techStack: ['Python', 'FastAPI', 'Google Gemini API', 'ChromaDB', 'SQLAlchemy', 'React 19', 'Tailwind CSS'],
     githubUrl: 'https://github.com/Gana-Y/Florix_AI',
-    liveUrl: 'https://florix-4rkmoj877-ganesh-y-s-projects.vercel.app',
+    liveUrl: 'https://florix-ai.vercel.app',
     imageUrl: '/images/florix-ai.png',
     tags: ['RAG pipeline', 'ChromaDB HNSW', '<200ms retrieval'],
     featured: true,
